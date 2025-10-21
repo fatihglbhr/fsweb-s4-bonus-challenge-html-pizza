@@ -79,3 +79,112 @@ header nav a {
   font-size: 1.2rem;
 }
 
+.main {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 5rem;
+}
+
+.big {
+  height: 449px;
+  width: 531px;
+  background: url("assets/iteration-2/cta/kart-1.png") no-repeat;
+  background-position: center;
+  background-size: cover;
+  border-radius: 1rem;
+}
+
+.content {
+  display: flex;
+  width: 60%;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  flex-direction: column;
+  margin: 3rem;
+  gap: 0.5rem;
+}
+
+.main .small {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap:1rem;
+}
+
+.item1 {
+  background: url("assets/iteration-2/cta/kart-2.png") no-repeat;
+
+}
+.item2 {
+  background: url("assets/iteration-2/cta/kart-3.png") no-repeat;
+
+}
+
+.item1, .item2 {
+  background-position: center;
+  background-size: cover;
+  width: 530px;
+  height: 220px;
+  border-radius: 1rem;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
+
+.content-small {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2rem;
+  padding-left: 2rem;
+  width: 45%;
+}
+
+.big h1 {
+  font-family: 'Quattrocento';
+  color: white;
+  font-size: 4rem;
+  font-weight: 700;
+}
+.big h2 {
+  font-family: 'Barlow';
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+
+.main a {
+  background-color: var(--bej);
+  font-size: 0.8rem;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  margin-top: 1rem;
+  color: var(--kirmizi);
+  font-family: 'Barlow';
+  font-weight: 600;
+}
+
+.item1 h1 {
+  color: var(--bej);
+  font-family: 'Barlow';
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 2.5rem;
+}
+
+.item2 h1 {
+  color: var(--koyu);
+  font-family: 'Barlow';
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 2.5rem;
+}
+.item2 h1 span {
+  color: var(--kirmizi);
+}
